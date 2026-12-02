@@ -18,10 +18,7 @@ export function hasSubstring(substr) {
     };
 }
 
-/*
-Напишите функцию `multiply(num)`, которая работает вот так:
-console.log(multiply(5)(10)); // 50
- */
+
 export function multiply(num) {
     // Возвращаем анонимную функцию, которая перемножает переданное число с num
     return function(secondNum) {
