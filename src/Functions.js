@@ -18,7 +18,6 @@ export function hasSubstring(substr) {
     };
 }
 
-
 export function multiply(num) {
     // Возвращаем анонимную функцию, которая перемножает переданное число с num
     return function(secondNum) {
